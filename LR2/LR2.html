@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+  <head>
+    <meta charset="UTF-8" />
+    <script src="scripts.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <title>LR2</title>
+  </head>
+
+  <body>
+    <div>
+      <h3> Малювання за допомогою подій миші </h3>
+
+      <div class="panel">
+        <button id="btn-points">Точки</button>
+        <button id="btn-triangles">Трикутники</button>
+        <button id="btn-circles">Кола</button>
+        <button id="btn-clear">Очистити</button>
+      </div>
+
+      <div class="panel">
+        <label for="select-color">Колір фігур:</label>
+        <select id="select-color">
+          <option value="0">Червоний</option>
+          <option value="1">Зелений</option>
+          <option value="2">Синій</option>
+          <option value="3">Жовтий</option>
+          <option value="4">Пурпурний</option>
+          <option value="5">Білий</option>
+        </select>
+
+        <label for="select-bg">Фон після очищення:</label>
+        <select id="select-bg">
+          <option value="0">Чорний</option>
+          <option value="1">Сірий</option>
+          <option value="2">Темно-синій</option>
+          <option value="3">Білий</option>
+        </select>
+      </div>
+
+      <canvas id="canvas-draw" width="650" height="500"></canvas>
+      <p id="status">Режим: точки</p>
+    </div>
+  </body>
+
+</html>
