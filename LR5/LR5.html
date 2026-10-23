@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+  <head>
+    <meta charset="UTF-8" />
+    <script src="scripts.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <title>LR5</title>
+  </head>
+
+  <body>
+    <div id="block-main">
+      <h3> Освітлення за моделлю Фонга </h3>
+      <canvas id="canvas-light" width="650" height="500"></canvas>
+      <div class="panel">
+        <label>Світло X: <input type="range" id="light-x" min="-5" max="5" step="0.1" value="2"></label>
+        <label>Світло Y: <input type="range" id="light-y" min="-5" max="5" step="0.1" value="2"></label>
+        <label>Світло Z: <input type="range" id="light-z" min="0" max="8" step="0.1" value="3"></label>
+      </div>
+      <div class="panel">
+        <label>Блиск: <input type="range" id="shininess" min="1" max="128" step="1" value="32"></label>
+        <label>Розсіяне світло: <input type="range" id="ambient" min="0" max="1" step="0.05" value="0.2"></label>
+        <label>Колір світла:
+          <select id="light-color">
+            <option value="0">Білий</option>
+            <option value="1">Жовтий</option>
+            <option value="2">Червоний</option>
+            <option value="3">Блакитний</option>
+            <option value="4">Зелений</option>
+          </select>
+        </label>
+      </div>
+    </div>
+  </body>
+</html>
